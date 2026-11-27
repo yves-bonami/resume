@@ -1,17 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 1056" role="img" aria-labelledby="title">
   <title id="title">devdotrun — Bauhaus staircase</title>
-  <rect width="1408" height="1056" fill="#faf3e6"/>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .canvas, .paper { fill: #191918; }
+      .ink { fill: #f5eddd; }
+      .ink-stroke { stroke: #f5eddd; }
+    }
+  </style>
+  <rect width="1408" height="1056" class="canvas" fill="#faf3e6"/>
   <path d="M418 604A282 282 0 1 1 755 159L418 389Z" fill="#d92b20"/>
-  <path d="M255 763H382L418 740V389L755 159L760 174V298L879 372V503H810V550H739V595H662V645H586V696H495V780H255Z" fill="#191918"/>
-  <path d="M432 397L688 220V575L432 732Z" fill="#fff4de"/>
-  <path d="M477 471L515 446V576L477 601ZM545 427L583 402V532L545 557ZM611 385L649 361V491L611 516Z" fill="#191918"/>
-  <path d="M755 166C936 66 1167 194 1167 418" fill="none" stroke="#191918" stroke-width="15"/>
+  <path d="M255 763H382L418 740V389L755 159L760 174V298L879 372V503H810V550H739V595H662V645H586V696H495V780H255Z" class="ink" fill="#191918"/>
+  <path d="M432 397L688 220V575L432 732Z" class="paper" fill="#fff4de"/>
+  <path d="M477 471L515 446V576L477 601ZM545 427L583 402V532L545 557ZM611 385L649 361V491L611 516Z" class="ink" fill="#191918"/>
+  <path d="M755 166C936 66 1167 194 1167 418" fill="none" class="ink-stroke" stroke="#191918" stroke-width="15"/>
   <path d="M879 236H1084V425H949L879 462Z" fill="#ffbf14"/>
-  <path d="M896 456L949 425V462H896Z" fill="#191918"/>
-  <path d="M495 696H586V645H662V595H739V550H810V503H880V462H949V426H1018V442H1118V780H495Z" fill="#fff4de"/>
-  <path d="M583 780V735H654V685H730V634H807V586H879V539H949V492H1018V442H1118V780Z" fill="#191918"/>
+  <path d="M896 456L949 425V462H896Z" class="ink" fill="#191918"/>
+  <path d="M495 696H586V645H662V595H739V550H810V503H880V462H949V426H1018V442H1118V780H495Z" class="paper" fill="#fff4de"/>
+  <path d="M583 780V735H654V685H730V634H807V586H879V539H949V492H1018V442H1118V780Z" class="ink" fill="#191918"/>
   <path d="M747 731L1118 508V780H747Z" fill="#205c9d"/>
-  <g fill="#191918" fill-rule="evenodd">
+  <g class="ink" fill="#191918" fill-rule="evenodd">
     <path d="M332 799H302V839A55 55 0 1 0 302 935V942H332ZM302 887A26 26 0 1 0 250 887A26 26 0 1 0 302 887Z"/>
     <path d="M455 895H376C381 915 408 922 423 902L447 916A55 55 0 1 1 455 895ZM377 876H424A25 25 0 0 0 377 876Z"/>
     <path d="M458 834H489L514 897L540 834H571L528 942H501Z"/>
