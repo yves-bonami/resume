@@ -1,4 +1,4 @@
-name: Publish CV
+name: Publish landing page
 
 on:
   push:
@@ -15,36 +15,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      SITE_BASE: /
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-node@v7
-        with:
-          node-version: '24'
-          cache: npm
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: scripts/pdf-requirements.txt
-      - name: Install PDF fonts
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y fontconfig fonts-dejavu-core
-      - run: npm ci
-      - run: npm run format:check
-      - run: npm run check
-      - name: Build both PDFs
-        run: |
-          python -m venv .venv
-          .venv/bin/pip install -r scripts/pdf-requirements.txt
-          npm run pdf
-      - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: dist
+          path: landing
 
   deploy:
     needs: build
